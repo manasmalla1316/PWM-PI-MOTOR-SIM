@@ -67,7 +67,7 @@ No need to draw simulink by hand. `PWM.m` will buil the model an run it
 |0.1 to 0.8s|0-->~3500 RPM|Smooth start|
 |0.8 to 1.3s|3500--->~4700 RPM|Targt increased|
 |1.3s to 1.6 s|~4700 RPM|flat|
-|1.6 to 2.1 s|4700-->~1200 RPM|Target dcreased/Braking|
+|1.6 to 2.1 s|4700-->~1200 RPM|Target decreased/Braking|
 |After 2.1 s|0 RPM|Motor OFF|
 **Meaning:** Rise time is ~0.7 s, no big overshoot, steady state is stable
 ## 7. Result
