@@ -10,7 +10,7 @@ No need to draw simulink by hand. `PWM.m` will buil the model an run it
 ## 2. Files
 |Files|Work|
 |:--|:--|
-|`PWM.m`|Main fo;e. Builds and runs the model |
+|`PWM.m`|Main file. Builds and runs the model |
 |`motor_pi_pwm_sim.slx`|Simulink model (made by PWM.m)|
 |`WAVES_MATLAB.jpg`|Shows the output waveforms|
 |`Readme.md`|This file|
