@@ -60,6 +60,7 @@ No need to draw simulink by hand. `PWM.m` will buil the model an run it
 - At 2.1 seconds: Drops to ~0 (Motor OFF)
   **Meaning:** Duty changes with error, if speed is low, duty goes up. If speed is high. duty goes down
 - Plot 3: Motor speed in RPM
+- 
 |Time|Speed|What Happened?|
 |:----|:---|:----|
 |0 to 0.1s|0 RPM|Starting delay|
